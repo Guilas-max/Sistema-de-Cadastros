@@ -9,7 +9,6 @@ Projeto de estudo feito com Python, Flask e SQLite. Simula um sistema real de ca
 - E-mail único: não permite cadastros duplicados
 - Senha guardada com hash
 - Mensagem de erro em caixa vermelha na página
-- Botão para mostrar e esconder a senha
 
 ## Como rodar
 
@@ -24,5 +23,6 @@ O banco é criado ao rodar o app.py, caso queira ver  os dados bastar abri-lo no
 - Tela de login
 - Algumas mensagens simples de validação na tela como: "Usuário cadastrado com sucesso"
 - Validação mais completa da data de nascimento
+- Botão para mostrar e esconder a senha
 - Erros separados por campo
 - Funções mais complexas futuras
